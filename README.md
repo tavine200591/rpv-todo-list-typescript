@@ -2,6 +2,7 @@
 
 ## Descrição
 
+<<<<<<< HEAD
 Este projeto é educacional e visa inserir os alunos do curso Técnico em Desenvolvimento de Sistemas do Senai Cataguases ao Ecossistema do React com Typescript
 
 ---
